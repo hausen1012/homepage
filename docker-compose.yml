@@ -1,0 +1,9 @@
+version: "3.8"
+
+services:
+  personal-site:
+    build: .
+    ports:
+      - "8080:80"
+    environment:
+      - BEIAN_CODE=沪ICP备00000000号-1
